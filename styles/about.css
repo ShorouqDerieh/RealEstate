@@ -1,0 +1,252 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: #FBF8EF;
+    font-family: 'Montserrat',sans-serif;
+}
+nav{
+    background:#F96E2A;
+    height: 80px;
+    width: 100%;
+}
+nav .logo{
+color: #FBF8EF;
+    font-size: 35px;
+    line-height: 80px;
+    padding:0 100px;
+    font-weight: bold;
+}
+nav ul{
+    float: right; /*float it to right*/
+    margin-right: 20px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+nav ul li a{
+    color: #FBF8EF;
+    font-size: 17px;
+    text-transform: uppercase;
+    padding: 7px 13px;
+    border-radius: 3px;
+}
+a:hover:not(.logo):not(.sced) {
+    background: #78B3CE;
+    transition: 0.5s ease;
+}
+.checkbtn{
+    font-size: 30px;
+    color: #FBF8EF;
+    float: right;
+    line-height: 80px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none;
+    transition: all 0.5s ease;
+}
+#check{
+    display: none;
+}
+.heading{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+}
+.heading h1{
+    font-size: 50px;
+    color:#F96E2A;
+    margin-bottom: 25px;
+    transition: all 0.5s;
+
+}
+.heading h1::after{
+    content: "";
+    width: 100%;
+    height: 4px;
+    display: block;
+    margin: 0 auto;
+    background-color: #78B3CE;
+}
+.heading p{
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+.container{
+    width:90%;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-image{
+    flex:1;
+    margin-right: 40px;
+    overflow: hidden;
+}
+.about-image img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+}
+.about-image:hover img{
+    transform: scale(1.2);
+}
+.content{
+    flex: 1;
+}
+.content h2{
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+.content p{
+    font-size: 18px;
+    line-height: 1.5;
+    
+}
+.counters{
+    padding: 3em 2em;
+    background:#78B3CE;
+    color:#FBF8EF;
+    text-align: center;
+    margin: 20px;
+}
+.counters>div{
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:4em 2em;
+}
+.counter{
+    position: relative;
+}
+.counter h1{
+    font-size: 3em;
+    margin-bottom:0.5em;
+}
+.counter:not(:last-child)::before{
+    content: '';
+    background: #FBF8EF;
+    position: absolute;
+    width:2px;
+    height: 3em;
+    top:50%;
+    transform: translateY(-50%);
+    right: -1em;
+}
+@media (max-width: 952px){
+.logo{
+    font-size: 30px;
+    padding-left: 50px;
+}
+    nav ul li a{
+        font-size: 16px;
+    }
+}
+@media (max-width: 982px){
+    .checkbtn{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width:100%;
+        height: 100vh;
+        background-color: #FBF8EF;
+        top:80px;
+        left:-100%;/*hidden*/
+        text-align: center;
+        transition: all 0.5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 50px 0;
+        line-height: 30px;
+    }
+    nav ul li a {
+        font-size: 20px;
+        color: #F96E2A;
+    }
+        a:hover,a.active {
+        background: none;
+        }
+        #check:checked ~ul{
+            left: 0;/*لما يصير chicked يعتيى اكبس عالمنيو*/
+            z-index: 1000;
+        }
+    .counters>div{
+        grid-template-columns: 1fr 1fr;
+    }
+    .counter:nth-child(2)::before{
+        display: none;
+    }
+}
+@media screen and (max-width:768px) {
+    .heading {
+        padding: 0px 20px;
+    }
+
+    .heading h1 {
+        font-size: 36px;
+    }
+
+    .heading p {
+        font-size: 17px;
+        margin-bottom: 0px;
+    }
+
+    .container {
+        padding: 0px;
+    }
+
+    .about {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .about-image {
+        margin-right: 0px;
+        margin-bottom: 20px;
+    }
+
+    .about p {
+        padding: 0px;
+        font-size: 16px;
+    }
+    .counters>div{
+        grid-template-columns: 1fr;
+        row-gap: 5em;
+    }
+    .counter:nth-child(2)::before{
+        display: block;
+    }
+    .counter:not(:last-child)::before{
+        width: 90%;
+        height: 2px;
+        top:auto;
+        right: auto;
+        bottom: -3em;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    #check:checked ~ul{
+        left: 0;/*لما يصير chicked يعتيى اكبس عالمنيو*/
+        z-index: 1000;
+
+        }
+}

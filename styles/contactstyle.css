@@ -1,0 +1,425 @@
+body{
+    /*background: url("imgs/img6.jpg");
+background-size: cover;
+    background-repeat: repeat;
+    background-attachment: fixed;*/
+    /*   margin: 0; /* Remove default margin */
+    /*   height: 100vh; /* Make the body fill the entire viewport height */
+    /* background-image: url("imgs/img12.jpg"); /* Replace with your image path */
+    /* background-size: cover; /* Ensure the image covers the entire area */
+    /*  background-position: center; /* Center the image */
+    /*   background-repeat: no-repeat;
+    /*   background-attachment: fixed;*/
+}
+
+/*.nav-logo p{
+color: #F96E2A;
+    font-size: 50px;
+    font-weight: 1000;
+}*/
+.dwella {
+    font-size: 50px;  /* Larger size for DWELLA */
+    color: #ff5733;   /* Example: Orange color */
+    font-weight: 1000;
+}
+
+.real-estate {
+    font-size: 24px;  /* Smaller size for Real Estate */
+    color: #333;      /* Dark gray color */
+    font-weight: 700;
+}
+.nav-munu ul{
+    display: flex;
+}
+.nav-munu ul li{
+    list-style-type:none ;
+}
+.nav-munu ul li .link{
+    text-decoration: none;
+    font-weight: 700;
+    color: #333;
+    padding-bottom: 15px;
+    margin: 0 25px;
+}
+.nav-buttun .btn{
+    width: 130px;
+    height: 40px;
+    font-weight: 500;
+    background:rgba(255, 255, 255,0.4);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.btn:hover{
+    background: rgba(255, 255,255,0.3);
+}
+#regesterbtn{
+    margin-left: 15px;
+}
+.btn.lbtn{
+    background: rgba(255,255,255,0.7);
+}
+.btn.btn.lbtn:hover{
+    background: rgba(255,255,255,0.5);
+}
+
+.nav-menu-btn{
+    display: none;
+}
+/*here*/
+.form-box{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    width: 512px;
+    height: 420px;
+    overflow: hidden;
+    z-index: 2;
+}
+.logc{
+    position: absolute;
+    left: 4px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.top span{
+    color: black;
+    padding:10px 0;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+}
+.top span a{
+    font-weight: 500;
+    color: black;
+    margin-left: 5px;
+}
+header{
+    color:black ;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+.towforms{
+    display: flex;
+    gap:10px;
+}
+.inputfeild{
+    font-size: 15px;
+    background:rgba(247, 231, 220, 1);
+    color:#78B3CE;
+    height: 50px;
+    width: 100%;
+    padding:0 10px 0 45px;
+    border:none;
+    border-radius: 30px;
+    outline: none;
+    transition: .2s ease;
+}
+.inputfeild:hover, .inputfeild:focus{
+    background:rgba(247, 231, 220, 0.7) ;
+}
+::-webkit-input-placeholder{
+    color:black;
+}
+.inputf i{
+    position: relative;
+    top:-35px;
+    left:17px;
+    color:black;
+}
+.submit{
+    font-size: 15px;
+    font-weight: 500;
+    color:black;
+    height: 45px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    background: rgb(247, 241, 229);
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+.submit:hover{
+    background: rgba(249, 219, 186, .5);
+    box-shadow: 1px 5px 7px 1px rgba(0,0,0,0.2);
+}
+.two-col{
+    display: flex;
+    justify-content: space-between;
+    color:black;
+    font-size: small;
+    margin-top: 10px;
+}
+.two-col .one{
+    display: flex;
+    gap:5px;
+}
+.two label a{
+    text-decoration: none;
+    color:black;
+}
+.two label a:hover{
+    text-decoration: underline;
+}
+/*responsive design*/
+@media screen and (max-width: 780px){
+    nav-button{
+        display: none;
+    }
+    .nav-munu{
+        top:100px;
+    }
+    .nav-menu-btn{
+        position: absolute;
+        top:-800px;
+        display: flex;
+        justify-content: center;
+        background: rgba(255,255,255,0.2);
+        width: 100%;
+        height: 90vh;
+        backdrop-filter: blur(20px);
+        transition: .3s;
+    }
+    .nav-munu ul{
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-menu-btn{
+        display: block;
+    }
+    .nav-munu-btn i{
+        font-size: 25px;
+        color: #FBF8EF;
+        padding:10px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: .3s;
+    }
+    .nav-munu-btn i:hover{
+        background: rgba(255,255,255,0.15);
+    }
+}
+@media only screen and(max-width: 540px){
+    .wrapper{
+        min-height: 100vh;
+    }
+    .form-box{
+        width: 100%;
+        height: 500px;
+    }
+
+    .register-page,.logc{
+        width: 100%;
+        padding: 0 20px;
+    }
+    .register-page .towforms{
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+.contact{
+    position: relative;
+    min-height: 100vh;
+    padding:50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url("../imgs/img10.jpg");
+    background-size:cover ;
+    background-attachment:fixed;
+    /* margin: 0; /* Remove default margin */
+    /* height: 100vh; /* Make the body fill the entire viewport height */
+    /* background-image: url("imgs/img12.jpg"); /* Replace with your image path */
+    /*background-size: cover;  Ensure the image covers the entire area */
+    /*background-position: center;  Center the image */
+    /* background-repeat: no-repeat; */
+    /*  background-attachment: fixed; */
+}
+.contact .contect{
+    max-width: 800px;
+    text-align: center;
+
+}
+.contact .contect h2{
+    font-size: 36px;
+    font-weight: 500;
+    color: #FBF8EF;
+}
+.contact .contect p{
+    font-weight: 300;
+    color: black;
+}
+.containerr{
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .contect p{
+    font-weight: 300;
+    color:  #FBF8EF;
+}
+.containerr{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.containerr .contactinfo{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.containerr .contactinfo .boxx{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+}
+.containerr .contactinfo .boxx .icon{
+    min-width: 60px;
+    height: 60px;
+    background:  #FBF8EF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 22px;
+}
+.containerr .contactinfo .boxx .text{
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color:  black;
+    flex-direction: column;
+    font-weight: 300;
+}
+.containerr .contactinfo .boxx .text h3{
+    font-weight: 500;
+    color: #78B3CE;
+
+}
+.contactform{
+    width: 40%;
+    padding: 40px;
+    background:  #fff;
+}
+.contactform h2{
+    font-size: 30px;
+    color:#333;
+    font-weight: 500;
+}
+.contactform .inputbox{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+.contactform .inputbox input,
+.contactform .inputbox textarea{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+}
+.contactform .inputbox span{
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: #666;
+}
+.contactform .inputbox input:focus ~ span,
+.contactform .inputbox input:valid ~ span,
+.contactform .inputbox textarea:focus ~ span,
+.contactform .inputbox input:valid ~ span{
+    color: #e91e63;
+    font-size: 12px;
+    transform: translateY(-20px);
+}
+.contactform .inputbox input[type="submit"]{
+    width: 100px;
+    background: #78B3CE;
+    color:  #FBF8EF;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+}
+@media  (max-width: 991px) {
+    .contact{
+        padding: 50px;
+    }
+    .containerr{
+        flex-direction: column;
+    }
+    .containerr .contactinfo{
+        margin-bottom: 40px;
+    }
+    .containerr .contactinfo,
+    .contactform{
+        width: 100%;
+    }
+}
+/*style for message sending*/
+.success, .alert {
+    width: 400px;
+    text-align: center;
+    position: fixed;  /* Keeps the message fixed to the top of the screen */
+    top: 20%;         /* Adjust this value to move it closer to the message box */
+    left: 50%;
+    transform: translateX(-50%);
+    color: whitesmoke;
+    padding: 12px 0;
+    z-index: 9999;    /* Ensures it's above all other content */
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.alert {
+    background-color: rgb(252, 59, 59);
+
+}
+
+.success {
+    background-color: rgb(44, 158, 24);
+}

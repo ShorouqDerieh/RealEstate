@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #FBF8EF;
+}
+span#y{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+span#y::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background:#F96E2A ;
+    clip-path: inset(47% 0 0 0);
+    z-index: -1;
+
+}
+.containerr .main-card{
+    width: 200%;
+
+    display: flex;
+    justify-content: space-evenly;
+    transition: all 1s ease;
+}
+
+
+
+.containerr{
+    max-width: 950px;
+
+    width: 100%;
+    overflow: hidden;
+    padding: 80px 0;
+
+}
+
+.main-card .cards .card{
+    background: #fff;
+    width: calc(100% / 3 - 10px);
+    padding: 30px;
+    border-radius: 24px;
+    transition: all 0.4s ease;
+}
+.main-card .cards .card:hover{
+    transform: translateY(-15px);
+}
+.main-card .cards{
+    width: calc(100% / 2 - 10px);
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    flex-wrap: wrap;
+
+}
+#ttwo:checked ~ .main-card{
+    margin-left: -100%;
+
+}
+.cards .card .contenttt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.cards .card .contenttt .img{
+    height: 130px;
+    width: 130px;
+    margin-bottom: 14px;
+    background: #F96E2A;
+    padding: 3px;
+    border-radius: 50%;
+}
+.card .contenttt .img img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    background:#fff ;
+    padding: 3px;
+    border: 3px solid #fff;
+
+}
+.card .contenttt .details .name{
+    font-size: 20px;
+    font-weight: 500;
+}
+.card .contenttt .details .job{
+    font-size: 20px;
+    color: #F96E2A;
+
+}
+.card .contenttt .media-icon{
+    display: flex;
+    margin-top: 10px;
+}
+.card .contenttt .media-icon a{
+    background: #F96E2A;
+    height: 35px;
+    width: 35px;
+    color:#fff;
+    margin: 0 4px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 33px;
+    font-size: 14px;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+}
+.contenttt .media-icon a:hover{
+    border-color:#F96E2A ;
+    color:#F96E2A ;
+    background: #fff;
+
+}
+.buttton{
+    display: flex;
+    margin: 20px;
+    justify-content: center;
+}
+.buttton label{
+    height: 15px;
+    width: 15px;
+    background: #fff;
+    margin: 0 4px;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+}
+.buttton label.active{
+    width: 35px;
+
+}
+#one:checked ~ .buttton label.onne{
+    width: 35px;
+}
+#ttwo:checked ~ .buttton label.ttwo{
+    width: 35px;
+}
+#ttwo:checked ~ .buttton label.onne{
+    width: 15px;
+}
+#one:checked ~ .buttton label.ttwo{
+    width: 15px;
+}
+input[type="radio"]{
+    display: none;
+}
+.nav{
+    position: fixed;
+    top:0;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height:100px;
+    line-height: 100px;
+    background: linear-gradient(rgba(225, 215, 183, 0.18),transparent);
+    z-index: 100;
+}
+@media (max-width: 768px) {
+    .main-card .cards .card{
+        width: calc(100% / 2 - 10px);
+        margin: 20px 0 10px 0;
+    }
+
+}
+@media (max-width: 600px) {
+    .main-card .cards .card{
+        width: 100%;
+    }
+}
+/*.nav-logo p{
+color: #F96E2A;
+    font-size: 50px;
+    font-weight: 1000;
+}*/
+.dwella {
+    font-size: 50px;  /* Larger size for DWELLA */
+    color: #ff5733;   /* Example: Orange color */
+    font-weight: 1000;
+}
+
+.real-estate {
+    font-size: 24px;  /* Smaller size for Real Estate */
+    color: #333;      /* Dark gray color */
+    font-weight: 700;
+}
+.nav-munu ul{
+    display: flex;
+}
+.nav-munu ul li{
+    list-style-type:none ;
+}
+.nav-munu ul li .link{
+    text-decoration: none;
+    font-weight: 700;
+    color: #333;
+    padding-bottom: 15px;
+    margin: 0 25px;
+}
+.nav-buttun .btn{
+    width: 130px;
+    height: 40px;
+    font-weight: 500;
+    background:rgba(255, 255, 255,0.4);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.btn:hover{
+    background: rgba(255, 255,255,0.3);
+}
+#regesterbtn{
+    margin-left: 15px;
+}
+.btn.lbtn{
+    background: rgba(255,255,255,0.7);
+}
+.btn.btn.lbtn:hover{
+    background: rgba(255,255,255,0.5);
+}
+
+.nav-menu-btn{
+    display: none;
+}
+/*here*/
+.form-box{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    width: 512px;
+    height: 420px;
+    overflow: hidden;
+    z-index: 2;
+}
+.logc{
+    position: absolute;
+    left: 4px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.top span{
+    color: black;
+    padding:10px 0;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+}
+.top span a{
+    font-weight: 500;
+    color: black;
+    margin-left: 5px;
+}
+header{
+    color:black ;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+.towforms{
+    display: flex;
+    gap:10px;
+}
+.inputfeild{
+    font-size: 15px;
+    background:rgba(247, 231, 220, 1);
+    color:#78B3CE;
+    height: 50px;
+    width: 100%;
+    padding:0 10px 0 45px;
+    border:none;
+    border-radius: 30px;
+    outline: none;
+    transition: .2s ease;
+}
+.inputfeild:hover, .inputfeild:focus{
+    background:rgba(247, 231, 220, 0.7) ;
+}
+::-webkit-input-placeholder{
+    color:black;
+}
+.inputf i{
+    position: relative;
+    top:-35px;
+    left:17px;
+    color:black;
+}
+.submit{
+    font-size: 15px;
+    font-weight: 500;
+    color:black;
+    height: 45px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    background: rgb(247, 241, 229);
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+.submit:hover{
+    background: rgba(249, 219, 186, .5);
+    box-shadow: 1px 5px 7px 1px rgba(0,0,0,0.2);
+}
+.two-col{
+    display: flex;
+    justify-content: space-between;
+    color:black;
+    font-size: small;
+    margin-top: 10px;
+}
+.two-col .one{
+    display: flex;
+    gap:5px;
+}
+.two label a{
+    text-decoration: none;
+    color:black;
+}
+.two label a:hover{
+    text-decoration: underline;
+}
+/*responsive design*/

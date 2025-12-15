@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    font-family: 'Poppins', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    /*background: url("imgs/img6.jpg");
+background-size: cover;
+    background-repeat: repeat;
+    background-attachment: fixed;*/
+    margin: 0; /* Remove default margin */
+    height: 100vh; /* Make the body fill the entire viewport height */
+    background-image: url("../imgs/img12.jpg"); /* Replace with your image path */
+    background-size: cover; /* Ensure the image covers the entire area */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+nav{
+    height: 80px;
+    width: 100%;
+}
+nav .logo{
+    line-height: 80px;
+    padding:0 100px;
+    font-family: fantasy;
+    text-decoration: none;
+}
+.logo .main{
+    color: #F96E2A;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.logo .two{
+    color:#F96E2A;
+    font-size: 25px;
+    font-weight: 400;
+    margin-left: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+nav ul{
+    float: right;
+    margin-right: 20px;
+
+}
+
+nav ul li{
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 3px;
+}
+nav ul li a{
+    color: #F96E2A;
+    font-size: 17px;
+    text-transform: uppercase;
+    padding: 7px 13px;
+    transition: color 0.3s ease;
+    border-radius: 10px;
+    text-decoration: none;
+}
+nav a:hover:not(.logo) {
+    background: #78B3CE;
+    transition: 0.5s ease;
+}
+.checkbtn{
+    font-size: 30px;
+    color: #F96E2A;
+    float: right;
+    line-height: 80px;
+    margin-right: 0px;
+    cursor: pointer;
+    display: none;
+    transition: all 0.5s ease;
+}
+#check{
+    display: none;
+}
+.wrapper{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 110vh;
+    background: rgba(39, 39, 39, 0.4);
+}
+.nav{
+    position: fixed;
+    top:0;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height:100px;
+    line-height: 100px;
+    background: linear-gradient(rgba(225, 215, 183, 0.18),transparent);
+    z-index: 100;
+}
+/*.nav-logo p{
+color: #F96E2A;
+    font-size: 50px;
+    font-weight: 1000;
+}*/
+.dwella {
+    font-size: 50px;  /* Larger size for DWELLA */
+    color: #ff5733;   /* Example: Orange color */
+    font-weight: 1000;
+}
+
+.real-estate {
+    font-size: 24px;  /* Smaller size for Real Estate */
+    color: #333;      /* Dark gray color */
+    font-weight: 700;
+}
+.nav-munu ul{
+    display: flex;
+}
+.nav-munu ul li{
+    list-style-type:none ;
+}
+.nav-munu ul li .link{
+    text-decoration: none;
+    font-weight: 700;
+    color: #333;
+    padding-bottom: 15px;
+    margin: 0 25px;
+}
+.nav-buttun .btn{
+    width: 130px;
+    height: 40px;
+    font-weight: 500;
+    background:rgba(255, 255, 255,0.4);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.btn:hover{
+    background: rgba(255, 255,255,0.3);
+}
+#regesterbtn{
+    margin-left: 15px;
+}
+.btn.lbtn{
+    background: rgba(255,255,255,0.7);
+}
+.btn.btn.lbtn:hover{
+    background: rgba(255,255,255,0.5);
+}
+
+.nav-menu-btn{
+    display: none;
+}
+/*here*/
+.form-box{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    width: 512px;
+    height: 420px;
+    overflow: hidden;
+    z-index: 2;
+}
+.logc{
+    position: absolute;
+    left: 4px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-page{
+    position: absolute;
+    right: -520px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.top span{
+    color: black;
+    padding:10px 0;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+}
+.top span a{
+    font-weight: 500;
+    color: black;
+    margin-left: 5px;
+}
+header{
+    color:black ;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+.towforms{
+    display: flex;
+    gap:10px;
+}
+.inputfeild{
+    font-size: 15px;
+    background:rgba(247, 231, 220, 1);
+    color:black;
+    height: 50px;
+    width: 100%;
+    padding:0 10px 0 45px;
+    border:none;
+    border-radius: 30px;
+    outline: none;
+    transition: .2s ease;
+}
+.inputfeild:hover, .inputfeild:focus{
+    background:rgba(247, 231, 220, 0.7) ;
+}
+::-webkit-input-placeholder{
+    color:black;
+}
+.inputf i{
+    position: relative;
+    top:-35px;
+    left:17px;
+    color:black;
+}
+.submit{
+    font-size: 15px;
+    font-weight: 500;
+    color:black;
+    height: 45px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    background: rgb(247, 241, 229);
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+.submit:hover{
+    background: rgba(249, 219, 186, .5);
+    box-shadow: 1px 5px 7px 1px rgba(0,0,0,0.2);
+}
+.two-col{
+    display: flex;
+    justify-content: space-between;
+    color:black;
+    font-size: small;
+    margin-top: 10px;
+}
+.two-col .one{
+    display: flex;
+    gap:5px;
+}
+.two label a{
+    text-decoration: none;
+    color:black;
+}
+.two label a:hover{
+    text-decoration: underline;
+}
+/*responsive design
+@media screen and (max-width: 780px){
+    .nav-button{
+        display: none;
+    }
+    .nav-munu{
+        top:100px;
+    }
+    .nav-menu-btn{
+        position: absolute;
+        top:-800px;
+        display: flex;
+        justify-content: center;
+        background: rgba(255,255,255,0.2);
+        width: 100%;
+        height: 90vh;
+        backdrop-filter: blur(20px);
+        transition: .3s;
+    }
+    .nav-munu ul{
+flex-direction: column;
+        text-align: center;
+    }
+    .nav-menu-btn{
+        display: block;
+    }
+   .nav-menu-btn i{
+        font-size: 25px;
+        color:black;
+        padding:10px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: .3s;
+    }
+    .nav-menu-btn i:hover{
+        background: rgba(255,255,255,0.15);
+    }
+}
+
+  // for the bar*/
+/*@media only screen and (max-width: 786px){
+.nav-buttun{
+    display: none;
+}
+    .nav-munu.responsive{
+        top: 100px;
+    }
+    .nav-munu{
+        position: absolute;
+        top: -800px;
+        display: flex;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.2);
+        width: 100%;
+        height: 90vh;
+        backdrop-filter: blur(20px);
+        transition: .3s;
+    }
+    .nav-munu ul{
+        flex-direction: column;
+        text-align: center;
+    }
+.nav-menu-btn{
+    display: block;
+}
+    .nav-menu-btn i{
+        font-size: 25px;
+        color: #fff;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: .3s;
+    }
+    .nav-menu-btn i:hover{
+        background: rgba(255, 255, 255, 0.15);
+    }
+}*/
+@media only screen and (max-width: 540px) {
+    .wrapper{
+        min-height: 100vh;
+    }
+    .form-box{
+        width: 100%;
+        height: 500px;
+    }
+    .logc,.register-page{
+        width: 100%;
+        padding: 0 20px;
+    }
+    .register-page,.towforms{
+        flex-direction: column;
+        gap: 0;
+    }
+}
+@media (max-width: 980px){
+    .checkbtn{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width:100%;
+        height: 100vh;
+        background-color: #FBF8EF;
+        top:80px;
+        left:-100%;/*hidden*/
+        text-align: center;
+        transition: all 0.5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 50px 0;
+        line-height: 30px;
+    }
+    nav ul li a {
+        font-size: 20px;
+        color: #F96E2A;
+    }
+    a:hover,a.active {
+        background: none;
+    }
+    #check:checked ~ul{
+        left: 0;/*لما يصير chicked يعتيى اكبس عالمنيو*/
+        z-index: 1000;
+    }}
